@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi 👋 I'm Britto Rajesh
 
-<!--
-**BrittoRajesh/brittorajesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA 2nd Year Student  
+💻 Aspiring Software Developer  
+📊 Interested in Machine Learning & Web Development  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+- **Languages:** Python, Java, C, C++ 
+- **Web:** HTML, CSS, JavaScript  
+- **Concepts:** Machine Learning Basics, Data Structures  
+- **Tools:** Git, GitHub, VS Code  
+
+---
+
+## 📂 Projects
+🔹 **Student Management System (Python)**  
+🔹 **Machine Learning Mini Projects**  
+🔹 **Portfolio Website (HTML, CSS, JS)**  
+
+*(More projects coming soon!)*
+
+---
+
+## 🏆 Achievements & Certifications
+- Participated in coding competitions  
+- Certified in Python / ML fundamentals  
+
+---
+
+## 📫 Connect with Me
+- LinkedIn: *Add your link here*  
+- Email: *brittorajesh79@gmail.com*
+
+---
+
+⭐ Feel free to explore my repositories!
